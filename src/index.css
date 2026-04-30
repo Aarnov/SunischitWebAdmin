@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  /* Exact shades pulled from the Deerwalk logo */
+  --color-deer-blue: #4285C5;   /* The sky blue circle */
+  --color-deer-green: #2D6A4F;  /* The forest green base */
+  --color-deer-dark: #1E3A5F;   /* A darker navy for text contrast */
+  
+  --font-inter: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+  font-family: var(--font-inter);
+}
